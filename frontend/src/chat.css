@@ -1,0 +1,137 @@
+.aiLaunch,
+.pulseChat {
+  position: fixed;
+  z-index: 20;
+  bottom: 20px;
+  right: 22px;
+  box-shadow: 0 12px 44px #10165030;
+}
+.aiLaunch {
+  border-radius: 40px;
+  padding: 14px 21px;
+  background: #121953;
+  color: white;
+  letter-spacing: 0.2px;
+}
+.aiLaunch:hover {
+  color: #fff;
+  background: #31388b;
+}
+.aiLaunch svg,
+.aiHead > svg {
+  color: #ff865f;
+}
+.pulseChat {
+  background: white;
+  border-radius: 22px;
+  width: min(400px, 96vw);
+  height: min(605px, 90dvh);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #dbe4f2;
+}
+.aiHead {
+  display: flex;
+  gap: 13px;
+  background: #101650;
+  color: white;
+  align-items: center;
+  padding: 14px 20px;
+  font-size: 18px;
+}
+.aiHead b {
+  margin-right: auto;
+}
+.aiHead button {
+  width: 29px;
+  height: 29px;
+}
+.aiContext {
+  background: #eaf6ff;
+  padding: 10px 18px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+.aiLog {
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 16px;
+  flex: 1;
+}
+.aiIntro {
+  margin: 30px 6px;
+}
+.aiIntro > svg {
+  height: 32px;
+  width: 32px;
+  color: #fc5024;
+  margin-bottom: 12px;
+}
+.aiMsg {
+  border-radius: 17px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.52;
+  margin-bottom: 14px;
+  padding: 12px 15px;
+}
+.aiMsg.user {
+  margin-left: 35px;
+  background: #171e5b;
+  color: white;
+  border-bottom-right-radius: 4px;
+}
+.aiMsg.assistant {
+  margin-right: 13px;
+  background: #f2f6fb;
+  border-bottom-left-radius: 4px;
+}
+.pulseChat small {
+  display: block;
+  margin-top: 12px;
+  font-size: 11px;
+}
+.pulseChat form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 15px 16px;
+  padding: 10px;
+  border: 1px solid #c1cad8;
+  border-radius: 16px;
+}
+.pulseChat form:focus-within {
+  border-color: #6268b9;
+}
+.pulseChat textarea {
+  flex: 1;
+  resize: none;
+  color: inherit;
+  font: inherit;
+  border: none;
+  outline: 0;
+}
+.pulseChat form button {
+  background: var(--orange);
+  color: white;
+  border-radius: 13px;
+  width: 40px;
+  height: 40px;
+}
+.pulseChat [role="alert"] {
+  color: #b33012;
+}
+main footer {
+  padding-bottom: 85px;
+}
+@media (max-width: 540px) {
+  .pulseChat {
+    right: 2vw;
+    bottom: 2vw;
+  }
+  .aiLaunch {
+    right: 12px;
+    bottom: 13px;
+  }
+}

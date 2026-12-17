@@ -8,3 +8,15 @@ dist/
 *.zip
 *.csv
 .vscode/
+
+.env*
+*.csv
+*.xlsx
+*.zip
+*.pem
+*.key
+venv/
+node_modules/
+dist/
+__pycache__/
+.railway/
